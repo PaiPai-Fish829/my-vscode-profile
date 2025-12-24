@@ -1,0 +1,21 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[javascript]": {"editor.defaultFormatter": "esbenp.prettier-vscode"},
+  "[typescript]": {"editor.defaultFormatter": "esbenp.prettier-vscode"},
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": true,
+  "path-intellisense.autoSlashAfterDirectory": true,
+  "python.defaultInterpreterPath": "C:\\Users\\admin\\.pyenv\\pyenv-win\\versions\\3.11.6\\python.exe",
+  "[python]": {"editor.formatOnType": true},
+  "workbench.editorAssociations": {"*.ipynb": "jupyter-notebook"},
+  "notebook.cellToolbarLocation": {"default": "right","jupyter-notebook": "left"},
+  "git.enableSmartCommit": true,
+  "git.autofetch": true,
+  "gitlens.advanced.messages": {"suppressGitMissingWarning": true},
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "markdown-preview-enhanced.usePandocParser": true,
+  "http.proxySupport": "off"
+}
